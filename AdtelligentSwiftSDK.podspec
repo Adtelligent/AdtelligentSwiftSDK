@@ -15,6 +15,7 @@ Pod::Spec.new do |s|
   }
 
   s.vendored_frameworks = 'AdtelligentSwiftSDK.xcframework'
+  s.preserve_paths      = 'OMLICENSE'
 
   s.requires_arc = true
 end
