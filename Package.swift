@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AdtelligentSwiftSDK",
-            url: "https://github.com/Adtelligent/AdtelligentSwiftSDK/releases/download/0.6.1/AdtelligentSwiftSDK.xcframework.zip",
-            checksum: "bbdf09922b904a69de8a9a07054a3a9a5801492cd70c2a2384cd1d17071dda3a"
+            url: "https://github.com/Adtelligent/AdtelligentSwiftSDK/releases/download/0.7.0/AdtelligentSwiftSDK.xcframework.zip",
+            checksum: "c6988b61827e29eb9db9a6dd6e1a1e4d5bbddf8c080f47e05d64f0162988b012"
         ),
     ]
 )
