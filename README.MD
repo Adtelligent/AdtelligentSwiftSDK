@@ -55,11 +55,13 @@ platform :ios, '15.0'
 use_frameworks!
 
 target 'YourApp' do
-  pod 'AdtelligentSwiftSDK', '~> 0.6'
+  pod 'AdtelligentSwiftSDK', :podspec => 'https://raw.githubusercontent.com/Adtelligent/AdtelligentSwiftSDK/main/AdtelligentSwiftSDK.podspec'
 end
 ```
 
-Then run `pod install` (or `pod repo update` first if the latest version isn't found).
+Then run `pod install`. The CocoaPods trunk became read-only in December 2026 and stops at 0.6.1, so the pod
+points at the podspec in this repository instead; `main` always holds the latest release. To pin a release
+after 0.7.0, put its tag in the URL in place of `main`.
 
 ---
 
