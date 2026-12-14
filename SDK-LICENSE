@@ -1,6 +1,6 @@
 Adtelligent Mobile SDK License Agreement
 
-Version 1.0, October 26, 2026
+Version 1.0, December 4, 2026
 
 IMPORTANT — READ CAREFULLY. THESE TERMS APPLY TO THE USE OF THE ADTELLIGENT
 SOFTWARE DEVELOPMENT KIT FOR MOBILE APPLICATIONS (IN OBJECT CODE FORMAT) AND ANY
@@ -127,7 +127,27 @@ a risk to the Adtelligent Services.
 
 8. Third-Party Software and Open Source Software
 
-8.1 The SDK does not include any third-party or open source software.
+8.1 The SDK includes the Open Measurement SDK (the “OM SDK”), a third-party open
+measurement software component made available by IAB Technology Laboratory, Inc.
+and its contributors (the “OM Licensors”) under the Open Measurement License for
+Native-App Measurement, Version 1.1 (the “OM License”), and not under this
+Agreement. Licensor provides a copy of the OM License located at
+https://tools.iabtechlab.com/pdf/Native-App-1.1.pdf with each release of the SDK
+and distributes the OM SDK only as part of the SDK, in the form made available
+by the OM Licensors and without modification. Licensee’s use of the OM SDK as
+part of the SDK is subject to the OM License in addition to this Agreement, and
+each person who uses the OM SDK as part of the SDK is bound by the terms of the
+OM License. Licensee must not modify the OM SDK and, to the extent Licensee
+distributes the OM SDK, must distribute it only in the form received from
+Licensor, without modification, together with a copy of the OM License. In the
+event of a conflict between the OM License and this Agreement regarding the OM
+SDK, the OM License prevails, and no provision of this Agreement will be
+construed to restrict any right granted under the OM License in respect of the
+OM SDK. Any warranty, condition or other term that Licensor gives in connection
+with the SDK is given by Licensor alone, on its own behalf and responsibility,
+and not on behalf of any OM Licensor, and will not be construed to contradict
+the OM License. Except for the OM SDK, as of the date of this Agreement the SDK
+does not include any third-party or open source software.
 
 8.2 Licensee may not use or link any open source code or other open source
 materials with the SDK in a manner that would cause the SDK (or any part of it)

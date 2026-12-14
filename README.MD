@@ -640,6 +640,9 @@ container. There is nothing to configure.
 - **Close.** `mraid.close()` is reported as `.close`: a banner is removed, a full-screen ad is dismissed. A
   full-screen creative needs no close button of its own (the SDK draws one) and should keep its top-right
   50×50 pt free.
+- **Open Measurement.** The SDK includes the IAB Open Measurement SDK (partner `Adtelligent`) and opens an OM
+  session for every HTML ad, banners and full-screen alike; the SDK's close button is registered as a friendly
+  obstruction. VAST ads are not measured through OM.
 - **Placement type** is `inline` for banners and `interstitial` for full-screen formats.
 - **Not supported:** `expand`, `resize`, `storePicture` and `createCalendarEvent` fire an MRAID `error` event.
   `supports()` returns `true` for `tel` and `inlineVideo` only.
@@ -724,4 +727,6 @@ The files in this repository (`Package.swift`, documentation) are licensed under
 `.xcframework` attached to this repository's releases, is not covered by that license. It is
 Copyright © 2026 Adtelligent Inc. and is licensed under the
 [Adtelligent Mobile SDK License Agreement](SDK-LICENSE), which also ships as `LICENSE` inside
-the release zip.
+the release zip. The framework includes the IAB Open Measurement SDK, which is licensed under the
+[Open Measurement License for Native-App Measurement](OMLICENSE), also shipped as `OMLICENSE`
+inside the release zip.
